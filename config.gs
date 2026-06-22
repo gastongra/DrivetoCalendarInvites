@@ -10,7 +10,7 @@ const FOLDER_NAME = "Calendar_Invitations";
 const PROCESSED_FOLDER_NAME = "processed";
 
 // Target Google Calendar ID (find this in Google Calendar settings)
-const CALENDAR_ID = "ku2udplftarmo5v0nmsohe6orc@group.calendar.google.com";
+const CALENDAR_ID = "";
 
 // Optional custom event title (leave empty to use filename or extracted title)
 const CUSTOM_TITLE = ""; 
